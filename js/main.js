@@ -74,47 +74,6 @@ $(function () {
   $win.on("resize", updateIndButtons);
   updateIndButtons();
 
-  /* ---------- Process wheel ---------- */
-  var $wheel = $("#wheel");
-  var $nodes = $wheel.find(".node");
-  var $steps = $(".step-panel .step");
-  var $bars = $("#stepBars span");
-  var total = $nodes.length;
-  var R = 42;                                   // orbit radius, % of the wheel
-  var circ = 2 * Math.PI * R;
-  var $progress = $wheel.find(".progress").attr({ "stroke-dasharray": circ, "stroke-dashoffset": circ });
-  var active = 0;
-  var timer = null;
-
-  // place the six step buttons evenly around the circle
-  $nodes.each(function (i) {
-    var a = (-90 + (360 / total) * i) * Math.PI / 180;
-    $(this).css({ left: 50 + R * Math.cos(a) + "%", top: 50 + R * Math.sin(a) + "%" });
-  });
-
-  function pad(n) { return (n < 10 ? "0" : "") + n; }
-
-  function showStep(i) {
-    active = (i + total) % total;
-    $nodes.removeClass("active done").attr("aria-pressed", "false").each(function (n) {
-      if (n < active) { $(this).addClass("done"); }
-    });
-    $nodes.eq(active).addClass("active").attr("aria-pressed", "true");
-    $bars.removeClass("on").slice(0, active + 1).addClass("on");
-    $progress.attr("stroke-dashoffset", circ * (1 - (active + 1) / total));
-    $("#stepMeta").text("Step " + pad(active + 1) + " / " + pad(total));
-    $steps.attr("hidden", true).eq(active).removeAttr("hidden").hide().fadeIn(reduceMotion ? 0 : 300);
-  }
-
-  function stopAuto() { clearInterval(timer); timer = null; }
-  function startAuto() { if (!reduceMotion) { timer = setInterval(function () { showStep(active + 1); }, 4500); } }
-
-  $nodes.on("click", function () { stopAuto(); showStep($(this).data("step")); });
-  $("#stepPrev").on("click", function () { stopAuto(); showStep(active - 1); });
-  $("#stepNext").on("click", function () { stopAuto(); showStep(active + 1); });
-  showStep(0);
-  startAuto();
-
   /* ---------- Testimonials slider ---------- */
   var $slides = $("#testi .slide");
   var $dots = $("#testi .dots button");

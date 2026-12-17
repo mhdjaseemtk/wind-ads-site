@@ -283,49 +283,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .cta-band p { max-width: 620px; font-size: 1.7rem; font-weight: 500; line-height: 1.3; letter-spacing: -0.03em; }
 
-/* ---------- process wheel ---------- */
-.kenweb {
-  position: relative; overflow: hidden; background: var(--ink); color: #fff;
-  border-radius: var(--radius-xl); padding: 80px 64px;
-}
-.kenweb .glow { position: absolute; left: -160px; bottom: -160px; width: 520px; height: 520px; border-radius: 50%; background: rgba(151, 192, 0, .3); filter: blur(120px); pointer-events: none; }
-.kenweb .head { position: relative; display: flex; align-items: center; gap: 40px; }
-.kenweb .head h2 { font-size: 2.6rem; line-height: 1.2; flex-shrink: 0; }
-.kenweb .head p { max-width: 580px; font-size: 1.125rem; line-height: 1.35; color: rgba(255, 255, 255, .75); }
-.kenweb .body { position: relative; display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); gap: 80px; align-items: center; margin-top: 64px; }
-.wheel { position: relative; width: 100%; max-width: 520px; aspect-ratio: 1; margin: 0 auto; }
-.wheel svg.ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
-.wheel .progress { transition: stroke-dashoffset .8s var(--ease); }
-.wheel .core {
-  position: absolute; inset: 24%; display: grid; place-items: center; text-align: center;
-  border-radius: 50%; border: 1px solid rgba(255, 255, 255, .15); background: rgba(255, 255, 255, .03);
-}
-.wheel .core small { display: block; font-size: .875rem; text-transform: uppercase; letter-spacing: .2em; color: rgba(255, 255, 255, .55); }
-.wheel .core strong { display: block; font-size: 4.6rem; font-weight: 500; line-height: 1; letter-spacing: -0.06em; }
-.wheel .core strong span { color: var(--blue); }
-.wheel .core em { display: block; margin-top: 8px; font-style: normal; font-size: .875rem; text-transform: uppercase; letter-spacing: .16em; color: rgba(255, 255, 255, .45); }
-.wheel .node {
-  position: absolute; display: grid; place-items: center; width: 64px; height: 64px; transform: translate(-50%, -50%);
-  border-radius: 50%; border: 1px solid rgba(255, 255, 255, .3); background: var(--ink); color: rgba(255, 255, 255, .8);
-  font-size: 1.125rem; font-weight: 500; transition: all .5s var(--ease);
-}
-.wheel .node:hover { border-color: #fff; }
-.wheel .node.done { border-color: var(--blue); color: #fff; }
-.wheel .node.active { border-color: var(--blue); background: var(--blue); color: var(--ink); transform: translate(-50%, -50%) scale(1.1); box-shadow: 0 0 0 8px rgba(151, 192, 0, .25); }
-.step-meta { font-size: .875rem; text-transform: uppercase; letter-spacing: .16em; color: rgba(255, 255, 255, .5); }
-.step-panel { min-height: 190px; margin-top: 16px; }
-.step-panel h3 { font-size: 3.4rem; line-height: 1.02; letter-spacing: -0.05em; }
-.step-panel p { margin-top: 20px; max-width: 46ch; font-size: 1.2rem; line-height: 1.35; color: rgba(255, 255, 255, .75); }
-.step-controls { display: flex; align-items: center; gap: 16px; margin-top: 32px; }
-.step-controls .prev { border-color: rgba(255, 255, 255, .3); color: #fff; }
-.step-controls .prev:hover { background: #fff; color: var(--ink); }
-.step-controls .next { border: 0; background: var(--blue); color: var(--ink); }
-.step-controls .next:hover { background: #fff; color: var(--ink); }
-.step-bars { display: flex; flex: 1; gap: 6px; margin-left: 8px; }
-.step-bars span { flex: 1; height: 4px; border-radius: 99px; background: rgba(255, 255, 255, .15); transition: background-color .5s; }
-.step-bars span.on { background: var(--blue); }
-.kenweb .foot { margin-top: 48px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, .15); }
-
 /* ---------- testimonials ---------- */
 .testi { position: relative; overflow: hidden; background: var(--ink); color: #fff; border-radius: var(--radius-xl); padding: 80px 64px; }
 .testi .mark-bg { position: absolute; right: -40px; top: -40px; height: 320px; width: auto; opacity: .08; pointer-events: none; }
@@ -449,8 +406,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   .client-row .meta { grid-column: 1; }
   .client-row .go { grid-column: 2; grid-row: 2; }
   .client-row .desc { grid-column: 1 / -1; }
-  .kenweb { padding: 64px 48px; }
-  .kenweb .body { grid-template-columns: 1fr; gap: 48px; }
   .contact-box { padding: 48px; }
   .contact-box .pic { display: none; }
   .kp-footer { padding: 0 32px; }
@@ -461,7 +416,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* small tablets and large phones: Bootstrap md breakpoint */
 @media (max-width: 767.98px) {
   .section-title { flex-direction: column; align-items: flex-start; gap: 24px; margin-bottom: 48px; }
-  .section-title h2, .kenweb .head h2 { font-size: 2.2rem; }
+  .section-title h2 { font-size: 2.2rem; }
   .ind-head { flex-direction: column; gap: 0; }
   .ind-head .section-title { margin-bottom: 24px; }
   .ind-nav { margin: 0 0 32px; }
@@ -474,13 +429,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   .client-row h3 { font-size: 2rem; }
   .cta-band { flex-direction: column; align-items: flex-start; padding: 32px; }
   .cta-band p { font-size: 1.4rem; }
-  .kenweb .head { flex-direction: column; align-items: flex-start; gap: 24px; }
-  .wheel .node { width: 48px; height: 48px; font-size: 1rem; }
-  .wheel .core strong { font-size: 3.2rem; }
-  .wheel .core small, .wheel .core em { font-size: .7rem; }
-  .step-panel { min-height: 210px; }
-  .step-panel h3 { font-size: 2.4rem; }
-  .step-panel p { font-size: 1.1rem; }
   .testi { padding: 56px 24px; }
   .testi .bubble { padding: 40px 32px; }
   .testi blockquote { font-size: 1.2rem; }
@@ -503,7 +451,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   .ind-rail { margin: 0 calc(var(--gutter) * -1); padding: 0 var(--gutter) 16px; scroll-padding-inline: var(--gutter); }
   .ind-card { flex-basis: 82vw; max-width: 340px; height: 420px; padding: 28px; }
   .client-row a { padding: 32px 8px; column-gap: 24px; }
-  .kenweb { padding: 56px 24px; border-radius: 36px; }
   .contact-box { padding: 48px 24px; border-radius: 36px; }
   .kp-footer { padding: 0 var(--gutter); }
   .kp-footer .panel { padding: 56px 20px 40px; }
