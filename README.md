@@ -1,13 +1,20 @@
-# Wind Ads
+﻿# Wind Ads
 
-Static website for Wind Ads, a creative and growth marketing agency in Calicut, Kerala. The site covers advertising, video editing, digital marketing and selected work on Instagram.
+Website for Wind Ads, a creative and growth marketing agency in Calicut, Kerala. The site covers advertising, video editing and digital marketing, with links to the agency’s Instagram posts and reels.
 
-The responsive homepage retains the original Bootstrap and jQuery layout and interactions. Its black, white and lime theme is defined in `css/style.css`. Update company details, project links and metadata in `index.html`.
+## Run locally
 
-Open `index.html` locally, or run `python -m http.server 8000` and visit [localhost:8000](http://localhost:8000). GitHub Pages publishes from the root of `main`.
+Open `index.html` in your browser, or run `python -m http.server 8000` from the project directory and visit [localhost:8000](http://localhost:8000). The site uses HTML, CSS and plain JavaScript, with no build step or external dependencies.
 
-The contact and updates forms open a prefilled email draft. The visitor sends it from their email app.
+## Update the site
 
-Contact [windadsdigital@gmail.com](mailto:windadsdigital@gmail.com) or visit [@wind_ads](https://www.instagram.com/wind_ads/).
+- `index.html` holds the site copy, social links, contact details and search metadata.
+- `css/style.css` holds the black, white and lime theme, responsive layout and animations.
+- `js/main.js` validates project enquiries and opens a draft in the visitor’s email app. The recipient comes from the email link in `index.html`. Visitors send the email from their app.
+- `assets/wind-ads.svg` is the site icon.
 
-The service illustrations are from the MIT-licensed Positivus template.
+## Contact
+
+- Email [windadsdigital@gmail.com](mailto:windadsdigital@gmail.com)
+- Phone [+91 85890 36673](tel:+918589036673)
+- Instagram [@wind_ads](https://www.instagram.com/wind_ads/)
