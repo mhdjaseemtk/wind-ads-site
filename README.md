@@ -19,6 +19,5 @@ Open `index.html` in your browser, or run `python -m http.server 8000` from the 
 ## Contact
 
 - Email [windadsdigital@gmail.com](mailto:windadsdigital@gmail.com)
-- Phone [+91 85908 11026](tel:+918590811026)
 - Phone [+91 85890 36673](tel:+918589036673)
 - Instagram [@wind_ads](https://www.instagram.com/wind_ads/)
