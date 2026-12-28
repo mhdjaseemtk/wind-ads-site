@@ -1,6 +1,6 @@
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const rows = document.querySelectorAll("#work .work-grid");
-const pixelsPerSecond = 38;
+const pixelsPerSecond = 45;
 
 for (const row of rows) {
   const direction = row.dataset.scrollDirection === "reverse" ? -1 : 1;

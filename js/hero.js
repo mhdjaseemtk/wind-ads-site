@@ -3,10 +3,7 @@
 (async () => {
   const hero = document.querySelector(".hero");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const scene = document.createElement("div");
-  scene.className = "scene";
-  scene.setAttribute("aria-hidden", "true");
-  hero.prepend(scene);
+  const scene = hero.querySelector(".scene");
 
   // Read as data first, so WebGL accepts the picture from any host.
   const load = async (src) => {
@@ -190,8 +187,6 @@
     gl.uniform1i(at("ad"), 2);
     const wall = at("wall");
     const frame = at("frame"), size = at("size"), clock = at("time"), narrow = at("narrow");
-    scene.append(canvas);
-
     let time = calm ? 20 : 0, last = performance.now(), lean = 0, pointer = 0;
     hero.addEventListener("pointermove", (event) => { pointer = event.clientX / innerWidth - 0.5; });
     const actions = document.querySelector(".actions");
@@ -231,6 +226,7 @@
       requestAnimationFrame(tick);
     };
     draw();
+    scene.append(canvas);
     if (calm) addEventListener("resize", draw);
     else requestAnimationFrame(tick);
   } catch (error) {
