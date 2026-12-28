@@ -3,6 +3,7 @@ const rows = document.querySelectorAll("#work .work-grid");
 const pixelsPerSecond = 38;
 
 for (const row of rows) {
+  const direction = row.dataset.scrollDirection === "reverse" ? -1 : 1;
   const originals = [...row.children];
   const copies = originals.map((item) => {
     const copy = item.cloneNode(true);
@@ -32,7 +33,7 @@ for (const row of rows) {
     if (row.matches(":hover, :focus-within") || pointerActive || now < resumeAfter || cycleWidth <= row.clientWidth) {
       position = row.scrollLeft;
     } else {
-      position = (position + elapsed * pixelsPerSecond / 1000) % cycleWidth;
+      position = (position + direction * elapsed * pixelsPerSecond / 1000 + cycleWidth) % cycleWidth;
       row.scrollLeft = position;
     }
     frame = requestAnimationFrame(tick);
