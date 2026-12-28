@@ -14,8 +14,6 @@ nav a:hover, nav a[aria-current], footer a:hover { color: var(--accent); }
 }
 .section-label { color: var(--accent); }
 .site-footer { background: #0d0d0d; }
-.about-visual { isolation: isolate; background: var(--accent); }
-.about-visual img { filter: grayscale(1); mix-blend-mode: multiply; }
 .about-visual-copy {
   position: absolute;
   inset: 12% auto auto 9%;
