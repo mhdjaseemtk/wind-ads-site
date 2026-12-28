@@ -13,8 +13,8 @@
   <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/hero/horizon.webp" as="image">
   <link rel="stylesheet" href="css/style.css?v=ember">
-  <link rel="stylesheet" href="css/growth.css?v=still">
-  <link rel="stylesheet" href="css/home-sections.css?v=three-rows">
+  <link rel="stylesheet" href="css/growth.css?v=growing-ball">
+  <link rel="stylesheet" href="css/home-sections.css?v=contact-board">
   <link rel="stylesheet" href="css/theme.css?v=header-spacing">
 </head>
 <body id="top">
@@ -28,12 +28,13 @@
         <a href="#work">Work</a>
         <a href="#services">Services</a>
       </nav>
+      <a class="pill solid header-contact" href="#contact">Contact us</a>
     </header>
     <div class="hero-content">
       <p class="tag"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M1 9.5 4.5 6l2 2L11 3M7.5 3H11v3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Growth marketing agency in Kerala</p>
       <h1>Growth Marketing That Turns Attention Into Customers.</h1>
       <div class="actions">
-        <a class="pill solid" href="#contact">Contact us</a>
+        <a class="pill solid" href="mailto:windadsdigital@gmail.com?subject=I%20want%20to%20grow%20my%20business">Get started</a>
       </div>
       <div class="about">
         <p>We make the ads, creatives and websites that bring you more leads.</p>
@@ -48,6 +49,18 @@
     </div>
     <div class="about-visual">
       <img src="assets/hero/about-growth.png" alt="" width="1536" height="1024" loading="lazy">
+      <svg class="growth-motion" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g>
+          <circle class="growth-ball-halo" r="19">
+            <animate attributeName="r" values="13;25;32;13" keyTimes="0;.42;.86;1" dur="7s" repeatCount="indefinite"/>
+          </circle>
+          <circle class="growth-ball" r="8">
+            <animate attributeName="r" values="5;10;14;5" keyTimes="0;.42;.86;1" dur="7s" repeatCount="indefinite"/>
+          </circle>
+          <animateMotion dur="7s" repeatCount="indefinite" path="M0 700C139 666 178 601 298 641S500 772 650 609S833 449 1006 470S1174 453 1250 327S1418 155 1536 109"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="7s" repeatCount="indefinite"/>
+        </g>
+      </svg>
       <p class="about-visual-copy">Built for<br>better results.</p>
     </div></section>
     <section class="home-section" id="work" aria-labelledby="work-title">
@@ -113,15 +126,20 @@
           </ul>
       <a class="pill" href="services.html">Explore services</a>
     </section>
+    <section class="home-section home-contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="section-label">Contact</p>
+        <h2 id="contact-title">Let’s talk growth.</h2>
+      </div>
+      <address>
+        <a href="mailto:windadsdigital@gmail.com">windadsdigital@gmail.com</a>
+        <a href="tel:+918590811026">+91 85908 11026</a>
+        <a href="https://www.instagram.com/wind_ads/">Instagram ↗</a>
+        <span>Calicut, Kerala</span>
+      </address>
+    </section>
   </main>
-  <footer class="site-footer" id="contact" aria-labelledby="contact-title">
-    <h2 id="contact-title">Let’s talk growth.</h2>
-    <address>
-      <span>Calicut, Kerala</span>
-      <a href="mailto:windadsdigital@gmail.com">windadsdigital@gmail.com</a>
-      <a href="tel:+918590811026">+91 85908 11026</a>
-      <a href="https://www.instagram.com/wind_ads/">Instagram ↗</a>
-    </address>
+  <footer class="site-footer">
     <div class="footer-base"><span>Wind Ads</span><a href="#top">Back to top ↑</a></div>
   </footer>
 </body>
