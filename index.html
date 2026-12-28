@@ -13,14 +13,14 @@
   <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/hero/horizon.webp" as="image">
   <link rel="stylesheet" href="css/style.css?v=ember">
-  <link rel="stylesheet" href="css/growth.css?v=graph-motion">
-  <link rel="stylesheet" href="css/home-sections.css?v=portfolio-videos">
-  <script src="js/hero.js?v=ember" defer></script>
+  <link rel="stylesheet" href="css/growth.css?v=still">
+  <link rel="stylesheet" href="css/home-sections.css?v=swipe-gallery">
   <link rel="stylesheet" href="css/theme.css?v=header-spacing">
 </head>
 <body id="top">
   <main>
   <div class="hero">
+    <div class="scene still" aria-hidden="true"></div>
     <header>
       <a class="home" href="./" aria-label="Wind Ads home"><span class="wordmark"><img src="assets/wind-ads-wordmark.png" alt="" width="1080" height="1350"></span></a>
       <nav aria-label="Main navigation">
@@ -48,43 +48,63 @@
     </div>
     <div class="about-visual">
       <img src="assets/hero/about-growth.png" alt="" width="1536" height="1024" loading="lazy">
-      <svg class="growth-arrow" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-        <path d="M-14 0H14M3 -10L14 0L3 10">
-          <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" path="M-20 706C178 674 172 601 298 641S500 772 650 609S833 449 1006 470S1174 453 1250 327S1418 155 1556 104"/>
-          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.88;1" dur="7s" repeatCount="indefinite"/>
-        </path>
-      </svg>
       <p class="about-visual-copy">Built for<br>better results.</p>
     </div></section>
     <section class="home-section" id="work" aria-labelledby="work-title">
       <p class="section-label">Portfolio</p>
       <h2 id="work-title">Selected work.</h2>
-      <div class="work-group">
-        <h3>Videos</h3>
-        <div class="work-grid video-grid">
+      <section class="work-group" aria-labelledby="video-title">
+        <div class="work-heading">
+          <h3 id="video-title">Videos</h3>
+        </div>
+        <div class="work-grid video-grid" id="video-track" tabindex="0" role="region" aria-labelledby="video-title">
           <video autoplay muted loop playsinline poster="assets/work/videos/video-38165.jpg" aria-label="Portfolio video 1" src="assets/work/videos/video-38165.mp4"></video>
           <video autoplay muted loop playsinline poster="assets/work/videos/video-85636.jpg" aria-label="Portfolio video 2" src="assets/work/videos/video-85636.mp4"></video>
           <video autoplay muted loop playsinline poster="assets/work/videos/mazali.jpg" aria-label="Mazali" src="assets/work/videos/mazali.mp4"></video>
           <video autoplay muted loop playsinline poster="assets/work/videos/img-9941.jpg" aria-label="Portfolio video 4" src="assets/work/videos/img-9941.mp4"></video>
           <video autoplay muted loop playsinline poster="assets/work/videos/img-0116.jpg" aria-label="Portfolio video 5" src="assets/work/videos/img-0116.mp4"></video>
         </div>
-      </div>
-      <div class="work-group">
-        <h3>Posters</h3>
-        <div class="work-grid posters">
+      </section>
+      <section class="work-group" aria-labelledby="poster-title">
+        <div class="work-heading">
+          <h3 id="poster-title">Posters</h3>
+        </div>
+        <div class="work-grid poster-grid" id="poster-track" tabindex="0" role="region" aria-labelledby="poster-title">
           <figure><a href="assets/work/posters/nutmix-energy.jpg"><img src="assets/work/posters/nutmix-energy.jpg" alt="Energy in every bite · Nutmix" loading="lazy"></a><figcaption>Energy in every bite · Nutmix</figcaption></figure>
           <figure><a href="assets/work/posters/bangkok-pattaya.jpg"><img src="assets/work/posters/bangkok-pattaya.jpg" alt="Bangkok &amp; Pattaya · SA Holidays" loading="lazy"></a><figcaption>Bangkok &amp; Pattaya · SA Holidays</figcaption></figure>
+          <figure><a href="assets/work/posters/everything-but-an-identity.jpg"><img src="assets/work/posters/everything-but-an-identity.jpg" alt="Everything but an identity · Wind Ads" loading="lazy"></a><figcaption>Everything but an identity · Wind Ads</figcaption></figure>
           <figure><a href="assets/work/posters/wisdom-teeth.jpg"><img src="assets/work/posters/wisdom-teeth.jpg" alt="Wisdom teeth · Elite Dental" loading="lazy"></a><figcaption>Wisdom teeth · Elite Dental</figcaption></figure>
+          <figure><a href="assets/work/posters/wedding-decoration.jpg"><img src="assets/work/posters/wedding-decoration.jpg" alt="Wedding decoration · SA Events &amp; Catering" loading="lazy"></a><figcaption>Wedding decoration · SA Events &amp; Catering</figcaption></figure>
+          <figure><a href="assets/work/posters/nutmix-strength.jpg"><img src="assets/work/posters/nutmix-strength.jpg" alt="Strength in every bite · Nutmix" loading="lazy"></a><figcaption>Strength in every bite · Nutmix</figcaption></figure>
+          <figure><a href="assets/work/posters/onam-greetings.jpg"><img src="assets/work/posters/onam-greetings.jpg" alt="Onam greetings · Wind Ads" loading="lazy"></a><figcaption>Onam greetings · Wind Ads</figcaption></figure>
+          <figure><a href="assets/work/posters/thailand.jpg"><img src="assets/work/posters/thailand.jpg" alt="Thailand · SA Holidays" loading="lazy"></a><figcaption>Thailand · SA Holidays</figcaption></figure>
+          <figure><a href="assets/work/posters/interior-design.jpg"><img src="assets/work/posters/interior-design.jpg" alt="Interior design · Interiors" loading="lazy"></a><figcaption>Interior design · Interiors</figcaption></figure>
+          <figure><a href="assets/work/posters/smile-with-confidence.jpg"><img src="assets/work/posters/smile-with-confidence.jpg" alt="Smile with confidence · Dental care" loading="lazy"></a><figcaption>Smile with confidence · Dental care</figcaption></figure>
+          <figure><a href="assets/work/posters/ventara-celebrations.jpg"><img src="assets/work/posters/ventara-celebrations.jpg" alt="Celebrations · Ventara" loading="lazy"></a><figcaption>Celebrations · Ventara</figcaption></figure>
+          <figure><a href="assets/work/posters/want-more-leads.jpg"><img src="assets/work/posters/want-more-leads.jpg" alt="Want more leads? · Wind Ads" loading="lazy"></a><figcaption>Want more leads? · Wind Ads</figcaption></figure>
+          <figure><a href="assets/work/posters/nutmix-honey.jpg"><img src="assets/work/posters/nutmix-honey.jpg" alt="Mixed nuts with honey · Nutmix" loading="lazy"></a><figcaption>Mixed nuts with honey · Nutmix</figcaption></figure>
+          <figure><a href="assets/work/posters/are-leads-low.jpg"><img src="assets/work/posters/are-leads-low.jpg" alt="Are leads low? · Wind Ads" loading="lazy"></a><figcaption>Are leads low? · Wind Ads</figcaption></figure>
+          <figure><a href="assets/work/posters/breakdown-tab.jpg"><img src="assets/work/posters/breakdown-tab.jpg" alt="Why use the Breakdown tab? · Ads tips" loading="lazy"></a><figcaption>Why use the Breakdown tab? · Ads tips</figcaption></figure>
         </div>
-      </div>
-      <div class="work-group">
-        <h3>Logos</h3>
-        <div class="work-grid logos">
-          <figure><a href="assets/work/branding/nutmix-logo.jpg"><img src="assets/work/branding/nutmix-logo.jpg" alt="Nutmix" loading="lazy"></a><figcaption>Nutmix</figcaption></figure>
-          <figure><a href="assets/work/branding/falcon-logo.jpg"><img src="assets/work/branding/falcon-logo.jpg" alt="Falcon" loading="lazy"></a><figcaption>Falcon</figcaption></figure>
-          <figure><a href="assets/work/branding/thrift-hub-logo.jpg"><img src="assets/work/branding/thrift-hub-logo.jpg" alt="Thrift Hub" loading="lazy"></a><figcaption>Thrift Hub</figcaption></figure>
+      </section>
+      <section class="work-group" aria-labelledby="logo-title">
+        <div class="work-heading">
+          <h3 id="logo-title">Logos</h3>
         </div>
-      </div>
+        <div class="work-grid logo-grid" id="logo-track" tabindex="0" role="region" aria-labelledby="logo-title">
+          <figure><a href="assets/work/branding/nutmix-logo.jpg"><img src="assets/work/branding/nutmix-logo.jpg" alt="Nutmix logo" loading="lazy"></a><figcaption>Nutmix logo</figcaption></figure>
+          <figure><a href="assets/work/branding/falcon-logo.jpg"><img src="assets/work/branding/falcon-logo.jpg" alt="Falcon logo" loading="lazy"></a><figcaption>Falcon logo</figcaption></figure>
+          <figure><a href="assets/work/branding/thrift-hub-logo.jpg"><img src="assets/work/branding/thrift-hub-logo.jpg" alt="Thrift Hub Clothing logo" loading="lazy"></a><figcaption>Thrift Hub Clothing logo</figcaption></figure>
+          <figure><a href="assets/work/branding/nutmix-jar.jpg"><img src="assets/work/branding/nutmix-jar.jpg" alt="Nutmix jar label" loading="lazy"></a><figcaption>Nutmix jar label</figcaption></figure>
+          <figure><a href="assets/work/branding/nutmix-honey-jar.jpg"><img src="assets/work/branding/nutmix-honey-jar.jpg" alt="Nutmix honey jar" loading="lazy"></a><figcaption>Nutmix honey jar</figcaption></figure>
+          <figure><a href="assets/work/branding/falcon-card.jpg"><img src="assets/work/branding/falcon-card.jpg" alt="Falcon logo on a red card" loading="lazy"></a><figcaption>Falcon logo on a red card</figcaption></figure>
+          <figure><a href="assets/work/branding/falcon-wall-sign.jpg"><img src="assets/work/branding/falcon-wall-sign.jpg" alt="Falcon lit wall sign" loading="lazy"></a><figcaption>Falcon lit wall sign</figcaption></figure>
+          <figure><a href="assets/work/branding/falcon-street-sign.jpg"><img src="assets/work/branding/falcon-street-sign.jpg" alt="Falcon street sign" loading="lazy"></a><figcaption>Falcon street sign</figcaption></figure>
+          <figure><a href="assets/work/branding/thrift-hub-hoodie.jpg"><img src="assets/work/branding/thrift-hub-hoodie.jpg" alt="Thrift Hub hoodie, front and back" loading="lazy"></a><figcaption>Thrift Hub hoodie, front and back</figcaption></figure>
+          <figure><a href="assets/work/branding/thrift-hub-shop.jpg"><img src="assets/work/branding/thrift-hub-shop.jpg" alt="Thrift Hub shop interior" loading="lazy"></a><figcaption>Thrift Hub shop interior</figcaption></figure>
+          <figure><a href="assets/work/branding/thrift-hub-tag.jpg"><img src="assets/work/branding/thrift-hub-tag.jpg" alt="Thrift Hub clothing tag" loading="lazy"></a><figcaption>Thrift Hub clothing tag</figcaption></figure>
+        </div>
+      </section>
     </section>
     <section class="home-section" id="services" aria-labelledby="services-title">
       <p class="section-label">Services</p>
@@ -99,12 +119,12 @@
           </ul>
       <a class="pill" href="services.html">Explore services</a>
     </section>
+    <section class="home-section home-contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s talk growth.</h2>
+      <a class="pill solid" href="contact.html">Contact us</a>
+    </section>
   </main>
   <footer class="site-footer">
-    <div>
-      <h2>Let’s talk growth.</h2>
-      <a class="pill" href="contact.html">Get in touch</a>
-    </div>
     <address>
       <span>Calicut, Kerala</span>
       <a href="mailto:windadsdigital@gmail.com">windadsdigital@gmail.com</a>

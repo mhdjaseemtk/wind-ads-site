@@ -12,7 +12,24 @@
 .story h2 { font-size: clamp(2rem, 3.5vw, 3.5rem); }
 .work-group { margin-top: 2.5rem; }
 .work-group h3, .service-list h3 { margin: 0; font-size: clamp(1.3rem, 2.5vw, 2rem); font-weight: 500; letter-spacing: -.04em; }
-.work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.75rem, 2vw, 1.5rem); margin-top: 1rem; }
+.work-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.work-grid {
+  display: grid;
+  grid-template-rows: repeat(2, auto);
+  grid-auto-flow: column;
+  grid-auto-columns: 29%;
+  gap: clamp(.75rem, 2vw, 1.5rem);
+  align-items: start;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding: .375rem .375rem .75rem;
+  margin-top: 1rem;
+}
+.work-grid::-webkit-scrollbar { display: none; }
+.work-grid > * { min-width: 0; scroll-snap-align: start; scroll-margin-inline-start: .375rem; }
+.video-grid { grid-auto-columns: 38%; }
 .work-grid figure { margin: 0; }
 .work-grid img { width: 100%; aspect-ratio: 1; background: #141414; border-radius: .75rem; object-fit: contain; }
 .work-grid figcaption { margin-top: .65rem; color: #d0d0d0; font-size: .875rem; }
@@ -20,12 +37,12 @@
 .service-list { list-style: none; padding: 0; margin: 2rem 0; }
 .service-list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem 2rem; align-items: baseline; }
 .service-list p, .site-footer address { color: #d0d0d0; }
-.site-footer { padding: clamp(2.5rem, 6vw, 6rem) var(--edge) 1.5rem; display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; background: #101417; }
+.site-footer { padding: clamp(2.5rem, 6vw, 6rem) var(--edge) 1.5rem; display: grid; gap: 2rem; background: #101417; }
 .site-footer address { display: grid; align-content: end; gap: .6rem; font-style: normal; overflow-wrap: anywhere; }
 .site-footer a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .footer-base { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid #343a3d; padding-top: 1.25rem; }
 @media (max-width: 600px) {
-  .posters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .work-grid { grid-auto-columns: 60%; }
   .service-list li, .site-footer { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -37,6 +54,6 @@
   background: #111;
   border-radius: .75rem;
 }
-@media (max-width: 600px) {
-  .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
+.work-grid > :last-child { scroll-snap-align: end; }
+
+.home-contact h2 { max-width: 13ch; }

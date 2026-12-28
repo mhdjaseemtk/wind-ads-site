@@ -1,6 +1,6 @@
 # Wind Ads
 
-Website for Wind Ads, a growth marketing agency in Calicut, Kerala. The landing page is one screen with an animated photo, a headline and contact links. Services, About and Contact are separate pages.
+Website for Wind Ads, a growth marketing agency in Calicut, Kerala. The homepage opens with a still photo, followed by About, Selected Work, Services and Contact. Services, About and Contact also have dedicated pages.
 
 ## Run locally
 
@@ -11,7 +11,6 @@ Open `index.html` in your browser, or run `python -m http.server 8000` from the 
 - `index.html` holds the copy, links, contact details and search metadata.
 - `services.html`, `about.html` and `contact.html` share `css/pages.css`. `js/contact.js` turns the form into an email draft.
 - `css/style.css` holds the landing page layout.
-- `js/hero.js` animates the photo with WebGL, plays an animation on the white light like a curved outdoor LED screen. Without WebGL the still photo shows.
 - `assets/hero/horizon-flow.png` tells the animation which way the light runs. It only fits `horizon.webp`.
 - `assets/clients` holds the client logos. `assets/wind-ads.svg` is the site icon.
 - The fonts are Geist and Geist Mono, under the licence in `assets/fonts/OFL.txt`.
