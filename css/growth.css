@@ -12,18 +12,16 @@
 }
 .story p + p { margin-top: .8rem; }
 .story .pill { margin-top: 1.25rem; }
-.about-visual { position: relative; overflow: hidden; background: #000; }
-.about-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.about-visual { position: relative; overflow: hidden; isolation: isolate; background: var(--accent); }
+.about-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); mix-blend-mode: multiply; }
 @media (max-width: 640px) {
   .growth { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .about-visual { aspect-ratio: 3 / 2; }
 }
 
 .growth-motion { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.growth-ball { fill: #effff9; }
-.growth-ball-halo { fill: #9bead2; opacity: .7; filter: blur(9px); }
-.growth-ball-still { display: none; }
+.growth-ball { fill: #fff8f3; }
+.growth-ball-halo { fill: var(--accent-hover); opacity: .7; filter: blur(9px); }
 @media (prefers-reduced-motion: reduce) {
   .growth-ball-track { display: none; }
-  .growth-ball-still { display: block; }
 }
