@@ -14,7 +14,7 @@
   <link rel="preload" href="assets/hero/horizon.webp" as="image">
   <link rel="stylesheet" href="css/style.css?v=ember">
   <link rel="stylesheet" href="css/growth.css?v=still">
-  <link rel="stylesheet" href="css/home-sections.css?v=swipe-gallery">
+  <link rel="stylesheet" href="css/home-sections.css?v=single-row">
   <link rel="stylesheet" href="css/theme.css?v=header-spacing">
 </head>
 <body id="top">
@@ -33,7 +33,7 @@
       <p class="tag"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M1 9.5 4.5 6l2 2L11 3M7.5 3H11v3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Growth marketing agency in Kerala</p>
       <h1>Growth Marketing That Turns Attention Into Customers.</h1>
       <div class="actions">
-        <a class="pill solid" href="contact.html">Contact us</a>
+        <a class="pill solid" href="#contact">Contact us</a>
       </div>
       <div class="about">
         <p>We make the ads, creatives and websites that bring you more leads.</p>
@@ -53,23 +53,12 @@
     <section class="home-section" id="work" aria-labelledby="work-title">
       <p class="section-label">Portfolio</p>
       <h2 id="work-title">Selected work.</h2>
-      <section class="work-group" aria-labelledby="video-title">
-        <div class="work-heading">
-          <h3 id="video-title">Videos</h3>
-        </div>
-        <div class="work-grid video-grid" id="video-track" tabindex="0" role="region" aria-labelledby="video-title">
+      <div class="work-grid" id="work-track" tabindex="0" role="region" aria-label="Portfolio videos, posters and logos">
           <video autoplay muted loop playsinline poster="assets/work/videos/video-38165.jpg" aria-label="Portfolio video 1" src="assets/work/videos/video-38165.mp4"></video>
           <video autoplay muted loop playsinline poster="assets/work/videos/video-85636.jpg" aria-label="Portfolio video 2" src="assets/work/videos/video-85636.mp4"></video>
           <video autoplay muted loop playsinline poster="assets/work/videos/mazali.jpg" aria-label="Mazali" src="assets/work/videos/mazali.mp4"></video>
           <video autoplay muted loop playsinline poster="assets/work/videos/img-9941.jpg" aria-label="Portfolio video 4" src="assets/work/videos/img-9941.mp4"></video>
           <video autoplay muted loop playsinline poster="assets/work/videos/img-0116.jpg" aria-label="Portfolio video 5" src="assets/work/videos/img-0116.mp4"></video>
-        </div>
-      </section>
-      <section class="work-group" aria-labelledby="poster-title">
-        <div class="work-heading">
-          <h3 id="poster-title">Posters</h3>
-        </div>
-        <div class="work-grid poster-grid" id="poster-track" tabindex="0" role="region" aria-labelledby="poster-title">
           <figure><a href="assets/work/posters/nutmix-energy.jpg"><img src="assets/work/posters/nutmix-energy.jpg" alt="Energy in every bite · Nutmix" loading="lazy"></a><figcaption>Energy in every bite · Nutmix</figcaption></figure>
           <figure><a href="assets/work/posters/bangkok-pattaya.jpg"><img src="assets/work/posters/bangkok-pattaya.jpg" alt="Bangkok &amp; Pattaya · SA Holidays" loading="lazy"></a><figcaption>Bangkok &amp; Pattaya · SA Holidays</figcaption></figure>
           <figure><a href="assets/work/posters/everything-but-an-identity.jpg"><img src="assets/work/posters/everything-but-an-identity.jpg" alt="Everything but an identity · Wind Ads" loading="lazy"></a><figcaption>Everything but an identity · Wind Ads</figcaption></figure>
@@ -85,13 +74,6 @@
           <figure><a href="assets/work/posters/nutmix-honey.jpg"><img src="assets/work/posters/nutmix-honey.jpg" alt="Mixed nuts with honey · Nutmix" loading="lazy"></a><figcaption>Mixed nuts with honey · Nutmix</figcaption></figure>
           <figure><a href="assets/work/posters/are-leads-low.jpg"><img src="assets/work/posters/are-leads-low.jpg" alt="Are leads low? · Wind Ads" loading="lazy"></a><figcaption>Are leads low? · Wind Ads</figcaption></figure>
           <figure><a href="assets/work/posters/breakdown-tab.jpg"><img src="assets/work/posters/breakdown-tab.jpg" alt="Why use the Breakdown tab? · Ads tips" loading="lazy"></a><figcaption>Why use the Breakdown tab? · Ads tips</figcaption></figure>
-        </div>
-      </section>
-      <section class="work-group" aria-labelledby="logo-title">
-        <div class="work-heading">
-          <h3 id="logo-title">Logos</h3>
-        </div>
-        <div class="work-grid logo-grid" id="logo-track" tabindex="0" role="region" aria-labelledby="logo-title">
           <figure><a href="assets/work/branding/nutmix-logo.jpg"><img src="assets/work/branding/nutmix-logo.jpg" alt="Nutmix logo" loading="lazy"></a><figcaption>Nutmix logo</figcaption></figure>
           <figure><a href="assets/work/branding/falcon-logo.jpg"><img src="assets/work/branding/falcon-logo.jpg" alt="Falcon logo" loading="lazy"></a><figcaption>Falcon logo</figcaption></figure>
           <figure><a href="assets/work/branding/thrift-hub-logo.jpg"><img src="assets/work/branding/thrift-hub-logo.jpg" alt="Thrift Hub Clothing logo" loading="lazy"></a><figcaption>Thrift Hub Clothing logo</figcaption></figure>
@@ -103,8 +85,7 @@
           <figure><a href="assets/work/branding/thrift-hub-hoodie.jpg"><img src="assets/work/branding/thrift-hub-hoodie.jpg" alt="Thrift Hub hoodie, front and back" loading="lazy"></a><figcaption>Thrift Hub hoodie, front and back</figcaption></figure>
           <figure><a href="assets/work/branding/thrift-hub-shop.jpg"><img src="assets/work/branding/thrift-hub-shop.jpg" alt="Thrift Hub shop interior" loading="lazy"></a><figcaption>Thrift Hub shop interior</figcaption></figure>
           <figure><a href="assets/work/branding/thrift-hub-tag.jpg"><img src="assets/work/branding/thrift-hub-tag.jpg" alt="Thrift Hub clothing tag" loading="lazy"></a><figcaption>Thrift Hub clothing tag</figcaption></figure>
-        </div>
-      </section>
+      </div>
     </section>
     <section class="home-section" id="services" aria-labelledby="services-title">
       <p class="section-label">Services</p>
@@ -119,12 +100,9 @@
           </ul>
       <a class="pill" href="services.html">Explore services</a>
     </section>
-    <section class="home-section home-contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Let’s talk growth.</h2>
-      <a class="pill solid" href="contact.html">Contact us</a>
-    </section>
   </main>
-  <footer class="site-footer">
+  <footer class="site-footer" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Let’s talk growth.</h2>
     <address>
       <span>Calicut, Kerala</span>
       <a href="mailto:windadsdigital@gmail.com">windadsdigital@gmail.com</a>
