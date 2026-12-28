@@ -54,7 +54,6 @@ h1 { max-width: 8em; font-size: clamp(2.75rem, 6.6vw, 7.5rem); }
 .body { display: grid; gap: clamp(5rem, 9vw, 9rem); padding: clamp(2.5rem, 5vw, 5rem) var(--edge) clamp(5rem, 9vw, 9rem); }
 .list li { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: baseline; gap: 1rem 3rem; padding: 1.75rem 0; border-top: 1px solid var(--line); }
 .list h2 { font-size: clamp(1.75rem, 3.4vw, 3.5rem); }
-.story { font-size: clamp(1.25rem, 1.9vw, 1.875rem); line-height: 1.35; letter-spacing: -.025em; }
 .reach { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 6rem; }
 
 @media (max-width: 860px) {
@@ -68,3 +67,6 @@ h1 { max-width: 8em; font-size: clamp(2.75rem, 6.6vw, 7.5rem); }
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+
+.about .top { min-height: clamp(15rem, 37svh, 23rem); padding-block: 5rem 2rem; }
+.about h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); }

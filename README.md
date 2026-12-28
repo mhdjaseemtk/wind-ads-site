@@ -9,7 +9,7 @@ Open `index.html` in your browser, or run `python -m http.server 8000` from the 
 ## Update the site
 
 - `index.html` holds the copy, links, contact details and search metadata.
-- `services.html`, `about.html` and `contact.html` share `css/pages.css`. `js/about.js` moves the ball along the line, and `js/contact.js` turns the form into an email draft.
+- `services.html`, `about.html` and `contact.html` share `css/pages.css`. `js/contact.js` turns the form into an email draft.
 - `css/style.css` holds the landing page layout.
 - `js/hero.js` animates the photo with WebGL, plays an animation on the white light like a curved outdoor LED screen. Without WebGL the still photo shows.
 - `assets/hero/horizon-flow.png` tells the animation which way the light runs. It only fits `horizon.webp`.

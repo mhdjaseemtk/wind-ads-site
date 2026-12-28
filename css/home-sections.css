@@ -9,10 +9,7 @@
   line-height: 1;
   letter-spacing: -.065em;
 }
-.story h2 { font-size: clamp(2.5rem, 5vw, 5rem); }
-main > .growth { background: radial-gradient(ellipse at 85% 65%, #14252e, transparent 60%); }
-.growth .story { font-size: clamp(1.1rem, 1.7vw, 1.5rem); line-height: 1.45; }
-.growth .story p { max-width: 31rem; }
+.story h2 { font-size: clamp(2rem, 3.5vw, 3.5rem); }
 .work-group { margin-top: 2.5rem; }
 .work-group h3, .service-list h3 { margin: 0; font-size: clamp(1.3rem, 2.5vw, 2rem); font-weight: 500; letter-spacing: -.04em; }
 .work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.75rem, 2vw, 1.5rem); margin-top: 1rem; }
