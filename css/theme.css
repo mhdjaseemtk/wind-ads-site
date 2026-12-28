@@ -1,4 +1,4 @@
-:root { --accent: #d54728; --accent-hover: #ef773a; --button-fill: #b23820; --button-hover: #9e2f1a; }
+:root { --accent: #d54728; --accent-hover: #ef773a; --button-fill: #b23820; --button-hover: #000; }
 ::selection { background: var(--accent); color: #000; }
 :focus-visible { outline-color: var(--accent); }
 nav a:hover, nav a[aria-current], footer a:hover { color: var(--accent); }
@@ -9,7 +9,7 @@ nav a:hover, nav a[aria-current], footer a:hover { color: var(--accent); }
 }
 .pill:hover, .pill:focus-visible, header .pill:hover {
   background: var(--button-hover);
-  border-color: var(--button-hover);
+  border-color: var(--accent);
   color: #fff;
 }
 .section-label { color: var(--accent); }
