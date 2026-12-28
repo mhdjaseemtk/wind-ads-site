@@ -1,6 +1,6 @@
 # Wind Ads
 
-Website for Wind Ads, a growth marketing agency in Perinthalmanna, Kerala. The landing page is one screen with an animated photo, a headline and contact links. Services, About and Contact are separate pages.
+Website for Wind Ads, a growth marketing agency in Calicut, Kerala. The landing page is one screen with an animated photo, a headline and contact links. Services, About and Contact are separate pages.
 
 ## Run locally
 

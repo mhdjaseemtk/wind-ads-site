@@ -16,8 +16,7 @@
 .work-grid figure { margin: 0; }
 .work-grid img { width: 100%; aspect-ratio: 1; background: #141414; border-radius: .75rem; object-fit: contain; }
 .work-grid figcaption { margin-top: .65rem; color: #d0d0d0; font-size: .875rem; }
-.reel-row, .service-list li { border-top: 1px solid #303030; padding: 1.25rem 0; }
-.reel-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.service-list li { border-top: 1px solid #303030; padding: 1.25rem 0; }
 .service-list { list-style: none; padding: 0; margin: 2rem 0; }
 .service-list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem 2rem; align-items: baseline; }
 .service-list p, .site-footer address { color: #d0d0d0; }
@@ -28,4 +27,16 @@
 @media (max-width: 600px) {
   .posters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .service-list li, .site-footer { grid-template-columns: minmax(0, 1fr); }
+}
+
+.video-grid video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  background: #111;
+  border-radius: .75rem;
+}
+@media (max-width: 600px) {
+  .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
