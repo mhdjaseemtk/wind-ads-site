@@ -34,7 +34,7 @@
 .service-list { list-style: none; padding: 0; margin: 2rem 0; }
 .service-list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem 2rem; align-items: baseline; }
 .service-list p, .home-contact address { color: #d0d0d0; }
-.site-footer { padding: 1.5rem var(--edge); }
+.site-footer { padding: 1.25rem var(--edge); color: #d0d0d0; font-size: .875rem; }
 .home-contact address { display: grid; align-content: end; gap: .6rem; font-style: normal; overflow-wrap: anywhere; }
 .site-footer a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .footer-base { display: flex; justify-content: space-between; gap: 1rem; }
@@ -62,11 +62,20 @@ header .header-contact { display: inline-flex; }
 .home-contact {
   display: grid;
   grid-template-columns: 2fr 1fr;
-  gap: 2rem;
-  align-items: end;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(3rem, 7vw, 7rem);
+  background: radial-gradient(ellipse at top right, #3b1b13, transparent 68%), #170f0d;
 }
 .home-contact h2 { margin-bottom: 0; }
-.home-contact a:hover { color: var(--accent); }
+.home-contact address {
+  padding: clamp(1rem, 2.5vw, 2rem);
+  border: 1px solid rgb(255 255 255 / .2);
+  border-radius: .75rem;
+  background: rgb(0 0 0 / .3);
+}
+.home-contact address a { color: #fff; }
+.home-contact address a:hover { color: var(--accent-hover); }
 
 @media (max-width: 600px) {
   .home-contact { grid-template-columns: minmax(0, 1fr); }
