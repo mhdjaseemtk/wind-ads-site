@@ -26,3 +26,7 @@ nav a:hover, nav a[aria-current], footer a:hover { color: var(--accent); }
   line-height: 1.05;
   text-shadow: 0 2px 12px #000;
 }
+
+.home { flex: none; display: grid; align-items: center; min-height: 2.75rem; }
+.wordmark { position: relative; display: block; width: clamp(6rem, 12vw, 10rem); aspect-ratio: 980 / 150; overflow: hidden; }
+.home .wordmark img { position: absolute; width: 110.21%; max-width: none; height: auto; margin: 0; left: -5.1%; top: -380%; }
