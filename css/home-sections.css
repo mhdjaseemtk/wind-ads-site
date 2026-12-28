@@ -97,6 +97,15 @@
 .home-contact address a { color: #fff; }
 .home-contact address a:hover { color: var(--accent-hover); }
 
+@media (max-width: 760px) {
+  .hero header .wordmark { width: clamp(5.75rem, 15vw, 6.5rem); }
+}
+@media (max-width: 380px) {
+  .hero header { padding-inline: 1rem; }
+  .hero header nav { column-gap: .38rem; }
+  .hero header nav a { font-size: .71875rem; }
+}
+
 @media (max-width: 600px) {
   .home-contact { grid-template-columns: minmax(0, 1fr); }
   .whatsapp-form { justify-self: start; }
