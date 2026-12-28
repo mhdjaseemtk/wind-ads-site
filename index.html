@@ -13,7 +13,7 @@
   <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/hero/horizon.webp" as="image">
   <link rel="stylesheet" href="css/style.css?v=ember">
-  <link rel="stylesheet" href="css/growth.css?v=original-board">
+  <link rel="stylesheet" href="css/growth.css?v=single-line">
   <link rel="stylesheet" href="css/home-sections.css?v=work-loop">
   <link rel="stylesheet" href="css/theme.css?v=original-board">
   <script src="js/work-loop.js?v=direction" defer></script>
@@ -49,18 +49,19 @@
     <p>We combine powerful creatives with smart advertising and continuous optimisation to turn attention into leads, sales and measurable growth.</p>
     </div>
     <div class="about-visual">
-      <img src="assets/hero/about-growth.png" alt="" width="1536" height="1024" loading="lazy">
-      <svg class="growth-motion" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-        <g>
+      <img src="assets/hero/about-growth-line.png" alt="" width="1536" height="1024" loading="lazy">
+      <svg class="growth-motion" viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+        <g class="growth-ball-track">
           <circle class="growth-ball-halo" r="19">
             <animate attributeName="r" values="13;25;32;13" keyTimes="0;.42;.86;1" dur="7s" repeatCount="indefinite"/>
           </circle>
           <circle class="growth-ball" r="8">
             <animate attributeName="r" values="5;10;14;5" keyTimes="0;.42;.86;1" dur="7s" repeatCount="indefinite"/>
           </circle>
-          <animateMotion dur="7s" repeatCount="indefinite" path="M0 700C139 666 178 601 298 641S500 772 650 609S833 449 1006 470S1174 453 1250 327S1418 155 1536 109"/>
+          <animateMotion dur="7s" repeatCount="indefinite" calcMode="linear" keyPoints="0;.95;.95" keyTimes="0;.82;1" path="M58 722C270 673 470 612 635 606C782 599 860 587 975 536C1102 479 1210 392 1309 315C1360 275 1413 244 1460 230"/>
           <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="7s" repeatCount="indefinite"/>
         </g>
+        <circle class="growth-ball growth-ball-still" cx="1400" cy="254" r="12"/>
       </svg>
       <p class="about-visual-copy">Built for<br>better results.</p>
     </div></section>
