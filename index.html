@@ -14,10 +14,11 @@
   <link rel="preload" href="assets/hero/horizon.webp" as="image">
   <link rel="stylesheet" href="css/style.css?v=ember">
   <link rel="stylesheet" href="css/growth.css?v=larger-orange-ball">
-  <link rel="stylesheet" href="css/home-sections.css?v=compact-sections">
+  <link rel="stylesheet" href="css/home-sections.css?v=whatsapp-form">
   <link rel="stylesheet" href="css/theme.css?v=compact-logo">
   <script src="js/hero.js?v=opening-only" defer></script>
   <script src="js/work-loop.js?v=faster-scroll" defer></script>
+  <script src="js/whatsapp-contact.js" defer></script>
 </head>
 <body id="top">
   <main>
@@ -132,13 +133,39 @@
       <div>
         <p class="section-label">Contact</p>
         <h2 id="contact-title">Let’s talk growth.</h2>
+        <address>
+          <a href="mailto:windadsdigital@gmail.com">windadsdigital@gmail.com</a>
+          <a href="tel:+918590811026">+91 85908 11026</a>
+          <a href="https://www.instagram.com/wind_ads/">Instagram ↗</a>
+          <span>Calicut, Kerala</span>
+        </address>
       </div>
-      <address>
-        <a href="mailto:windadsdigital@gmail.com">windadsdigital@gmail.com</a>
-        <a href="tel:+918590811026">+91 85908 11026</a>
-        <a href="https://www.instagram.com/wind_ads/">Instagram ↗</a>
-        <span>Calicut, Kerala</span>
-      </address>
+      <form class="whatsapp-form" id="whatsapp-form" action="https://wa.me/918590811026" aria-describedby="whatsapp-note">
+        <div class="contact-field">
+          <label for="whatsapp-name">Name</label>
+          <input id="whatsapp-name" name="name" autocomplete="name" required pattern=".*\S.*">
+        </div>
+        <div class="contact-field">
+          <label for="whatsapp-service">Service</label>
+          <select id="whatsapp-service" name="service" required>
+            <option value="" selected disabled>Select a service</option>
+            <option>Performance marketing</option>
+            <option>Meta Ads</option>
+            <option>Google Ads</option>
+            <option>SEO</option>
+            <option>Website design and development</option>
+            <option>Branding and creative design</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="contact-field">
+          <label for="whatsapp-place">Place</label>
+          <input id="whatsapp-place" name="place" required pattern=".*\S.*">
+        </div>
+        <button class="pill solid" type="submit" disabled>Send on WhatsApp</button>
+        <p id="whatsapp-note">WhatsApp opens with your message ready to send.</p>
+        <noscript><p><a href="https://wa.me/918590811026">Open WhatsApp to message Wind Ads</a></p></noscript>
+      </form>
     </section>
   </main>
   <footer class="site-footer">
