@@ -98,3 +98,5 @@ footer.site-footer { padding: clamp(2rem, 5vw, 3.5rem) var(--edge) 1.25rem; back
   .footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-links .home { grid-column: 1 / -1; }
 }
+
+.work-grid.work-loop { scroll-snap-type: none; }
