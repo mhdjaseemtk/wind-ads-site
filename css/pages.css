@@ -33,29 +33,7 @@ h1 { max-width: 11em; line-height: 1; letter-spacing: -.055em; text-wrap: balanc
 .list h2 { line-height: 1.1; letter-spacing: -.045em; }
 /* About: the glowing line runs across the full width, with no frame, behind the text */
 .about .body { padding-block: 0; }
-.growth { position: relative; overflow: hidden; container-type: inline-size; margin-inline: calc(var(--edge) * -1); }
-.story { position: relative; z-index: 1; width: 50%; min-height: max(100svh, 60cqw, 46rem); padding: clamp(2.5rem, 7cqw, 7rem) 0 0 var(--edge); }
-.rise { position: absolute; inset: 0; color: var(--ink); }
-.rise > svg { display: block; width: 100%; height: 100%; }
-.rise > svg path { vector-effect: non-scaling-stroke; }
-#line { stroke-width: clamp(5px, .65cqw, 9px); }
-.soft { stroke-width: clamp(18px, 2.4cqw, 34px); opacity: .7; filter: blur(16px); }
-.ball { position: absolute; width: clamp(1.75rem, 3cqw, 3.25rem); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle at 45% 25%, #fff 15%, #cfcfcf 50%, #777 78%, #ddd); box-shadow: 0 0 2rem color-mix(in srgb, var(--ink) 55%, transparent); }
-.mess > * { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; rotate: var(--turn); animation: sway 7s ease-in-out var(--wait) infinite alternate; }
-.mess b { font-size: var(--size); font-weight: 400; line-height: 1; letter-spacing: 0; white-space: nowrap; opacity: var(--see); }
-.sign { width: 3.2cqw; fill: none; stroke: currentColor; stroke-width: 6; stroke-linejoin: round; opacity: .7; }
-@container (max-width: 760px) {
-  .story { width: auto; min-height: 0; padding: 2.5rem var(--edge) 125cqw; }
-  .rise { top: auto; height: 120cqw; }
-  .mess > * { left: calc(var(--x) * 2 - 100%); }
-  .mess b { font-size: calc(var(--size) * 2.3); }
-  .mess .hand { left: 62%; top: 88%; }
-  .sign { width: 7.5cqw; }
-}
-.story p + p { margin-top: 1.25em; }
-.story .pill { margin-top: 2.5rem; }
-@keyframes sway { from { transform: translateY(-5%) rotate(-2deg); } to { transform: translateY(9%) rotate(3deg); } }
-.serif { font-family: "Word serif"; } .pixel { font-family: "Word pixel"; } .hand { font-family: "Word hand"; }
+.about .growth { margin-inline: calc(var(--edge) * -1); }
 .reach li { padding: 1rem 0; border-top: 1px solid var(--line); }
 .reach li a, .reach li b { display: block; font-size: clamp(1.25rem, 2vw, 2rem); font-weight: 400; line-height: 1.35; letter-spacing: -.035em; overflow-wrap: anywhere; }
 .reach li a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }

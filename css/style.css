@@ -34,7 +34,7 @@ nav a:hover { text-decoration: underline; }
 .pill.solid { border-color: rgb(255 255 255 / .55); background: linear-gradient(100deg, #707070, #444); }
 .pill:hover { background: #fff; color: #000; }
 
-main { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(2.5rem, 13svh, 9rem) var(--edge) clamp(2rem, 8svh, 5rem); }
+.hero-content { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(2.5rem, 13svh, 9rem) var(--edge) clamp(2rem, 8svh, 5rem); }
 .tag { display: flex; align-items: center; gap: .6rem; padding: .55rem .9rem; border: 1px solid rgb(255 255 255 / .16); border-radius: 3rem; background: rgb(255 255 255 / .07); font-size: .875rem; line-height: 1.2; }
 h1 { max-width: 9em; margin: 1.1rem 0 1.4rem; font-size: clamp(2.5rem, min(4.7vw, 8.4svh), 6rem); font-weight: 400; line-height: 1.02; letter-spacing: -.055em; }
 .actions { display: flex; align-items: center; gap: .75rem; width: 100%; }
@@ -50,7 +50,7 @@ h1 { max-width: 9em; margin: 1.1rem 0 1.4rem; font-size: clamp(2.5rem, min(4.7vw
   .home img { width: 2.75rem; height: 2.75rem; margin-right: 0; }
   nav { gap: .9rem; margin-left: auto; margin-right: 0; }
   header .pill { display: none; }
-  main { padding-top: 2.25rem; padding-bottom: 1.75rem; }
+  .hero-content { padding-top: 2.25rem; padding-bottom: 1.75rem; }
   h1 { font-size: clamp(2rem, 10.4vw, 4rem); }
   .actions { flex-wrap: wrap; justify-content: space-between; }
   .about { font-size: .875rem; }
