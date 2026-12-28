@@ -99,6 +99,8 @@
 
 @media (max-width: 760px) {
   .hero header .wordmark { width: clamp(5.75rem, 15vw, 6.5rem); }
+  .work-grid-videos { padding-inline: 0; }
+  .work-grid-videos > video { aspect-ratio: auto; background: transparent; }
 }
 @media (max-width: 380px) {
   .hero header { padding-inline: 1rem; }
