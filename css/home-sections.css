@@ -25,11 +25,14 @@
   padding: .375rem .375rem .75rem;
   margin-top: 1rem;
 }
+.work-grid-compact { grid-auto-columns: 27%; }
 .work-grid::-webkit-scrollbar { display: none; }
 .work-grid > * { min-width: 0; scroll-snap-align: start; scroll-margin-inline-start: .375rem; }
 .work-grid figure { margin: 0; }
 .work-grid img { width: 100%; aspect-ratio: 1; background: #141414; border-radius: .75rem; object-fit: contain; }
-.service-list li { border-top: 1px solid #303030; padding: 1.25rem 0; }
+#services { padding-block: clamp(3.25rem, 7.5vw, 7.5rem); }
+#services-title { font-size: clamp(2.375rem, 5.65vw, 5.65rem); }
+.service-list li { border-top: 1px solid #303030; padding: 1.125rem 0; }
 .service-list { list-style: none; padding: 0; margin: 2rem 0; }
 .service-list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem 2rem; align-items: baseline; }
 .service-list p, .home-contact address { color: #d0d0d0; }
@@ -39,6 +42,7 @@
 .footer-base { display: flex; justify-content: space-between; gap: 1rem; }
 @media (max-width: 600px) {
   .work-grid { grid-auto-columns: 60%; }
+  .work-grid-compact { grid-auto-columns: 57%; }
   .service-list li { grid-template-columns: minmax(0, 1fr); }
 }
 
