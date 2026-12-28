@@ -11,7 +11,7 @@ Open `index.html` in your browser, or run `python -m http.server 8000` from the 
 - `index.html` holds the copy, links, contact details and search metadata.
 - `services.html`, `about.html` and `contact.html` share `css/pages.css`. `js/contact.js` turns the form into an email draft.
 - `css/style.css` holds the landing page layout.
-- `js/hero.js` animates the homepage hero with WebGL.
+- `js/hero.js` runs the homepage’s one-time light reveal with WebGL.
 - `assets/hero/horizon-flow.png` tells the animation which way the light runs. It only fits `horizon.webp`.
 - `assets/clients` holds the client logos. `assets/wind-ads.svg` is the site icon.
 - The fonts are Geist and Geist Mono, under the licence in `assets/fonts/OFL.txt`.
