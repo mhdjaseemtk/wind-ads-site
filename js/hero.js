@@ -8,20 +8,6 @@
   scene.setAttribute("aria-hidden", "true");
   hero.prepend(scene);
 
-  // The visitor's choice of black and white or colour is remembered.
-  const looks = document.querySelectorAll(".look button");
-  const show = (look) => {
-    document.documentElement.dataset.look = look;
-    looks.forEach((button) => button.setAttribute("aria-pressed", button.value === look));
-  };
-  let saved = null;
-  try { saved = localStorage.getItem("look"); } catch { /* storage is blocked */ }
-  show(saved === "colour" ? "colour" : "mono");
-  looks.forEach((button) => button.addEventListener("click", () => {
-    show(button.value);
-    try { localStorage.setItem("look", button.value); } catch { /* storage is blocked */ }
-  }));
-
   // Read as data first, so WebGL accepts the picture from any host.
   const load = async (src) => {
     const image = new Image();
