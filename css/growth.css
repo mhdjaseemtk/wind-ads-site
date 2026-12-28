@@ -20,7 +20,7 @@
 }
 
 .growth-motion { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.growth-ball { fill: #fff8f3; }
+.growth-ball { fill: var(--accent-hover); stroke: #ffbb84; stroke-width: 2; }
 .growth-ball-halo { fill: var(--accent-hover); opacity: .7; filter: blur(9px); }
 @media (prefers-reduced-motion: reduce) {
   .growth-ball-track { display: none; }
