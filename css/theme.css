@@ -7,7 +7,7 @@ nav a:hover, nav a[aria-current], footer a:hover { color: var(--accent); }
   background: var(--button-fill);
   border-color: var(--button-fill);
 }
-.pill:hover, .pill:focus-visible {
+.pill:hover, .pill:focus-visible, header .pill:hover {
   background: var(--button-hover);
   border-color: var(--button-hover);
   color: #fff;
