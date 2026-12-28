@@ -10,7 +10,7 @@
   letter-spacing: -.065em;
 }
 .story h2 { font-size: clamp(2rem, 3.5vw, 3.5rem); }
-.service-list h3 { margin: 0; font-size: clamp(1.3rem, 2.5vw, 2rem); font-weight: 500; letter-spacing: -.04em; }
+.work-row h3, .service-list h3 { margin: 0; font-size: clamp(1.3rem, 2.5vw, 2rem); font-weight: 500; letter-spacing: -.04em; }
 .work-grid {
   display: grid;
   grid-template-rows: auto;
@@ -54,3 +54,5 @@
 .work-grid > :last-child { scroll-snap-align: end; }
 
 .site-footer h2 { margin: 0; }
+
+.work-row { margin-top: 2.5rem; }
